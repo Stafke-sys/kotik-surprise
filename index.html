@@ -26,7 +26,6 @@
   }
   h1 { color: #e0559c; margin: 0 0 15px; }
   h2 { font-weight: normal; margin: 0 0 25px; }
-  #question, #result, #hint { display: none; }
   input {
     border: 2px solid #ff8fbf;
     border-radius: 12px;
@@ -55,8 +54,17 @@
   #result { margin: 12px 0 0; }
   #hint { margin: 10px 0 0; font-style: italic; }
   .kitty {
-    font-size: 90px;
-    margin-bottom: 10px;
+    display: inline-block;
+    font-family: "Courier New", monospace;
+    font-size: 38px;
+    font-weight: bold;
+    line-height: 1.1;
+    color: #e0559c;
+    margin: 0 0 15px;
+    animation: bounce 1.2s infinite;
+  }
+  .heart {
+    font-size: 60px;
     animation: bounce 1.2s infinite;
   }
   @keyframes bounce {
@@ -79,7 +87,10 @@
 
 <!-- Окно 2: котёнок -->
 <div class="card" id="page2" style="display:none">
-  <div class="kitty">🐱💗</div>
+  <span class="heart">💗</span><br>
+  <pre class="kitty"> /\_/\ 
+( o.o )
+ &gt; ^ &lt;</pre>
   <h1>люлюлюю</h1>
 </div>
 
